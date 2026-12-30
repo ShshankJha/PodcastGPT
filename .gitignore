@@ -11,3 +11,5 @@ wheels/
 
 #files 
 output.txt
+*.json
+*.npy
